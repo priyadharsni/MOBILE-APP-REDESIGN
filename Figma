@@ -1,0 +1,9 @@
+https://www.figma.com/proto/mZjjBMl8cFRMZ18sUi5hoU/Untitled?node-id=0-1&t=rwGeNw86mZ3rUnOu-1
+
+Explanation for my prototype
+Purplle Mobile Application Redesign
+
+This prototype demonstrates a smooth e-commerce user flow for a skincare shopping experience.
+The user starts from the Purple home screen and navigates to the Categories section. From there, the user selects Skincare, where a curated list of products is displayed. By clicking View Products, the user is taken to the product listing page.
+On the next screen, the user chooses a specific brand—Pond’s—which opens the detailed product page. After reviewing the product, the user taps Add to Cart, proceeding to the order confirmation step.
+Finally, the user places the order and receives a confirmation popup. By selecting Continue Shopping, the user is redirected back to the Home page, completing the shopping flow seamlessly.
